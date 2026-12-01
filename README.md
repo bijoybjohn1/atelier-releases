@@ -42,26 +42,61 @@ The goal is simple: **if it would happen with real paint, it should happen in At
 - **Water tools no other brush has:** **Wet** (re-wet an area), **Dry** (dry it now), **Blow** (push wet paint like blowing through a straw), **Tilt** (tip the sheet and let gravity pull the water), **Lift** (take colour back out).
 - **Spray Paint:** mist and splatter that drip where the paint piles up, because the drips come from the simulation.
 
+<table>
+<tr>
+<td valign="top"><img src="docs/screenshots/tools.jpg" alt="Tools: Paint, Lift, Blend, Lasso, Pick, Wet, Dry, Smear, Blow, Tilt" width="64"></td>
+<td valign="top">
+<img src="docs/screenshots/settings-watercolour.jpg" alt="Watercolour brush settings: Size, Water, Pigment, Pickup, Smoothing" width="560"><br>
+<sub>The watercolour brush: how much water and pigment it carries, and how much it picks back up.</sub><br><br>
+<img src="docs/screenshots/settings-tilt.jpg" alt="Tilt settings: Horizontal, Vertical, Gravity, Level paper" width="620"><br>
+<sub>Tilt the sheet and set how strongly gravity pulls the water.</sub><br><br>
+<sub>Left: the tools. Wet, Dry, Smear, Blow and Tilt work on wet paint.</sub>
+</td>
+</tr>
+</table>
+
 ### 🎨 Oil and acrylic
 - **Paint with body:** strokes have height, so thick paint stands up as impasto and catches the light.
 - **Bristle brushes and a palette knife:** Van Gogh Impasto, Sargent Filbert, Palette Knife and Bristle Mixer pick up the paint underneath and drag it along, mixing as they go.
 - **Glazing:** thin layers over dry paint.
 - **A brush that runs out:** a loaded brush empties as you paint, just like a real one. Reload when you need more.
 
+<p><img src="docs/screenshots/settings-oil.jpg" alt="Oil brush settings: Size, Flow, Mix, Wet, Impasto, Glaze, Smoothing" width="620"><br>
+<sub>Every oil brush has Flow, Mix (how much it blends with paint already there), Wet, Impasto and Glaze.</sub></p>
+
 ### ✏️ Drawing and pastel
 - **Pencil, Charcoal Pencil, Ballpoint Pen, Fine-tip Ink Pen, Ink, Marker, Crayon and Soft and Grainy Pastels.**
 - **Pressure that behaves like a real pencil:** press lightly to skim the top of the paper's tooth, harder to fill the valleys.
 - **They follow the paper:** the same pencil looks different on smooth Bristol, rough watercolour paper or sanded pastel paper.
 
+<p><img src="docs/screenshots/brush-panel.jpg" alt="The brush panel with Favourites, Pencils, Pens, Pastels, Painting brushes and Oil paint brushes" width="240"><br>
+<sub>Brushes are grouped by medium. Star the ones you use most to keep them in Favourites.</sub></p>
+
 ### 🧪 A real paint box
 - **57 named pigments** with their real pigment codes (PY3, PR108, PB29 …), mixed in a **mixing cup** and saved to a **palette**.
 - **Mixing by light, not by pixels:** colours combine the way pigments do, which keeps mixes clean and natural.
 
+<table>
+<tr>
+<td valign="top" width="58%"><img src="docs/screenshots/mixing-cup.jpg" alt="Mixing cup with Cadmium Yellow Light, Ultramarine Blue and Hansa Yellow Light making green" width="100%"><br><sub>Yellow and blue in the cup make green, as real paint does.</sub></td>
+<td valign="top"><img src="docs/screenshots/pigments.jpg" alt="Pigment selector with swatches labelled by pigment code" width="100%"><br><sub>Pigments by their real codes.</sub></td>
+</tr>
+</table>
+
+<p><img src="docs/screenshots/mix-details.jpg" alt="Mix details: the mix's reflectance curve and the Kubelka-Munk mixing model" width="360"><br>
+<sub>Mix details shows how the mix reflects light across the spectrum.</sub></p>
+
 ### 📄 15 papers and canvases
 Hot Press, Cold Press and Rough watercolour paper · Bristol, Sketch Paper and Newsprint · Pastel Paper, Sanded Pastel Paper, Toned Grey and Black paper · Cotton Canvas, Fine Linen, Rough Linen, Canvas Board and Gesso Panel. Each one changes how the paint soaks in, spreads and grips.
 
+<p><img src="docs/screenshots/choose-your-surface.jpg" alt="New painting dialog with 15 papers and canvases grouped by watercolour, drawing, pastel and canvas" width="720"><br>
+<sub>Pick a surface and a shape when you start a painting.</sub></p>
+
 ### 🖼️ And everything you'd expect
 Layers for each medium plus image layers for references, lasso selections, undo and redo, project files that keep your layers and palette, and PNG export.
+
+<p><img src="docs/screenshots/layers.jpg" alt="Layers: Oil painting, Watercolor, Dry media, Canvas and Add image layer" width="232"><br>
+<sub>Each medium paints on its own layer.</sub></p>
 
 ## Download and start
 
