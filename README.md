@@ -98,6 +98,24 @@ Layers for each medium plus image layers for references, lasso selections, undo 
 <p><img src="docs/screenshots/layers.jpg" alt="Layers: Oil painting, Watercolor, Dry media, Canvas and Add image layer" width="232"><br>
 <sub>Each medium paints on its own layer.</sub></p>
 
+## Coming in a future release: the Brush & Canvas Lab
+
+Every brush and paper in Atelier is made and tuned in the **Brush & Canvas Lab**, the workshop behind the app. Today it is a tool for development only. It is planned for a future release, so you can make your own brushes and surfaces.
+
+- **Design brushes:** choose how the tip is made (from your own image, generated, or a built-in shape), how it touches the paper (stamp, continuous or multi-point) and which material it paints (watercolour, oil or dry media).
+- **Generate brush tips:** Round, Flat, Filbert, Chisel, Fan, Knife, Pencil point and Sponge, shaped with hairs, streaks, clumping, grain and breakup.
+- **Test as you go:** a test paper painted by the same simulation as the Painter, on any surface and in any shape.
+- **Make papers and canvases:** from an image or generated, with relief, absorption, drying speed and how wet the paper starts.
+
+<p><img src="docs/screenshots/lab-brushes.jpg" alt="The Lab's brush list beside a live test paper with a watercolour stroke running" width="100%"><br>
+<sub>Brushes on the left, a live test paper in the middle: this watercolour stroke is running down the sheet on its own.</sub></p>
+
+<p><img src="docs/screenshots/lab-tip-generator.jpg" alt="The tip generator with a Fan tip and sliders for hairs, streaks, clumping and grain" width="300"><br>
+<sub>The tip generator, making a fan brush.</sub></p>
+
+<p><img src="docs/screenshots/lab-canvases.jpg" alt="The Lab's canvas editor with Rough Linen selected, its height map and settings for relief, absorption and drying" width="100%"><br>
+<sub>Editing a surface: Rough Linen with its height map, relief, absorption and drying speed.</sub></p>
+
 ## Download and start
 
 1. Go to **[Releases](https://github.com/bijoybjohn1/atelier-releases/releases)** and open the newest version.
