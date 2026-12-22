@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Atelier by Bunny Desi'n: Every mark begins here. Watercolour, oil, dry media." width="100%">
+  <img src="docs/banner.png" alt="Atelier by Bunny Desi'n: Every mark begins here. Watercolour, oil and dry media, simulated." width="100%">
 </p>
 
 <h3 align="center">A painting studio where the paint is simulated, not stamped.</h3>
